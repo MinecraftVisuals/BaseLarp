@@ -18,8 +18,9 @@ jobs:
           gradle-version: 9.2.1
       - name: Build
         run: gradle build --no-daemon
+        working-directory: schematic-builder
       - name: Upload mod jar
         uses: actions/upload-artifact@v4
         with:
           name: schematic-builder
-          path: build/libs/*.jar
+          path: schematic-builder/build/libs/*.jar
