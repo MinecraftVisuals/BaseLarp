@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "schematicbuilder",
+  "version": "${version}",
+  "name": "Schematic Builder",
+  "description": "Press C, drop a .litematic file, and build it for real (no hologram) - works in singleplayer and on servers that have the mod.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.schematicbuilder.SchematicBuilder"],
+    "client": ["com.schematicbuilder.client.SchematicBuilderClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
